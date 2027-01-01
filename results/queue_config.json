@@ -1,0 +1,8 @@
+{
+  "host_msg_max": 10,
+  "simulator_cap": 10,
+  "uid": 0,
+  "path": "osal/src/os/posix/src/os-impl-queues.c",
+  "before": "queueAttr.mq_maxmsg  = queue->max_depth;",
+  "after": "queueAttr.mq_maxmsg  = queue->max_depth;\n    if (queueAttr.mq_maxmsg > 10) { queueAttr.mq_maxmsg = 10; queue->max_depth = 10; }"
+}

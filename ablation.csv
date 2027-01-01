@@ -1,0 +1,601 @@
+id,disabled,probe,feasible,failure,example
+wheel-0-16-2-1,True,all,True,True,"[0, 1, 15]"
+wheel-0-16-2-1,True,none,True,False,
+wheel-0-16-2-1,True,effect,False,,
+wheel-0-16-2-1,True,sign,False,,
+wheel-0-16-2-1,True,large,False,,
+wheel-0-16-2-1,False,all,True,True,"[0, 1, 15]"
+wheel-0-16-2-1,False,none,True,False,
+wheel-0-16-2-1,False,effect,False,,
+wheel-0-16-2-1,False,sign,False,,
+wheel-0-16-2-1,False,large,False,,
+wheel-0-16-3-1,True,all,True,True,"[3, 5, 11]"
+wheel-0-16-3-1,True,none,True,False,
+wheel-0-16-3-1,True,effect,True,False,
+wheel-0-16-3-1,True,sign,True,True,"[2, 13, 15]"
+wheel-0-16-3-1,True,large,False,,
+wheel-0-16-3-1,False,all,True,True,"[0, 9, 15]"
+wheel-0-16-3-1,False,none,True,False,
+wheel-0-16-3-1,False,effect,True,False,
+wheel-0-16-3-1,False,sign,True,False,
+wheel-0-16-3-1,False,large,False,,
+wheel-0-16-4-1,True,all,True,True,"[11, 14, 15]"
+wheel-0-16-4-1,True,none,True,False,
+wheel-0-16-4-1,True,effect,True,False,
+wheel-0-16-4-1,True,sign,True,True,"[2, 13, 15]"
+wheel-0-16-4-1,True,large,True,False,
+wheel-0-16-4-1,False,all,True,True,"[11, 14, 15]"
+wheel-0-16-4-1,False,none,True,False,
+wheel-0-16-4-1,False,effect,True,False,
+wheel-0-16-4-1,False,sign,True,False,
+wheel-0-16-4-1,False,large,True,False,
+wheel-0-16-5-1,True,all,True,True,"[11, 14, 15]"
+wheel-0-16-5-1,True,none,True,False,
+wheel-0-16-5-1,True,effect,True,False,
+wheel-0-16-5-1,True,sign,True,True,"[2, 13, 15]"
+wheel-0-16-5-1,True,large,True,False,
+wheel-0-16-5-1,False,all,True,True,"[11, 14, 15]"
+wheel-0-16-5-1,False,none,True,False,
+wheel-0-16-5-1,False,effect,True,False,
+wheel-0-16-5-1,False,sign,True,False,
+wheel-0-16-5-1,False,large,True,False,
+wheel-0-16-6-1,True,all,True,True,"[11, 14, 15]"
+wheel-0-16-6-1,True,none,True,False,
+wheel-0-16-6-1,True,effect,True,False,
+wheel-0-16-6-1,True,sign,True,True,"[2, 13, 15]"
+wheel-0-16-6-1,True,large,True,False,
+wheel-0-16-6-1,False,all,True,True,"[11, 14, 15]"
+wheel-0-16-6-1,False,none,True,False,
+wheel-0-16-6-1,False,effect,True,False,
+wheel-0-16-6-1,False,sign,True,False,
+wheel-0-16-6-1,False,large,True,False,
+wheel-0-16-2-3,True,all,True,False,
+wheel-0-16-2-3,True,none,True,False,
+wheel-0-16-2-3,True,effect,False,,
+wheel-0-16-2-3,True,sign,False,,
+wheel-0-16-2-3,True,large,False,,
+wheel-0-16-2-3,False,all,True,False,
+wheel-0-16-2-3,False,none,True,False,
+wheel-0-16-2-3,False,effect,False,,
+wheel-0-16-2-3,False,sign,False,,
+wheel-0-16-2-3,False,large,False,,
+wheel-0-16-3-3,True,all,True,False,
+wheel-0-16-3-3,True,none,True,False,
+wheel-0-16-3-3,True,effect,False,,
+wheel-0-16-3-3,True,sign,True,False,
+wheel-0-16-3-3,True,large,False,,
+wheel-0-16-3-3,False,all,True,True,"[0, 9, 15]"
+wheel-0-16-3-3,False,none,True,False,
+wheel-0-16-3-3,False,effect,False,,
+wheel-0-16-3-3,False,sign,True,False,
+wheel-0-16-3-3,False,large,False,,
+wheel-0-16-4-3,True,all,True,True,"[11, 13, 14]"
+wheel-0-16-4-3,True,none,True,False,
+wheel-0-16-4-3,True,effect,False,,
+wheel-0-16-4-3,True,sign,True,False,
+wheel-0-16-4-3,True,large,True,False,
+wheel-0-16-4-3,False,all,True,True,"[11, 13, 14]"
+wheel-0-16-4-3,False,none,True,False,
+wheel-0-16-4-3,False,effect,False,,
+wheel-0-16-4-3,False,sign,True,False,
+wheel-0-16-4-3,False,large,True,False,
+wheel-0-16-5-3,True,all,True,True,"[11, 13, 14]"
+wheel-0-16-5-3,True,none,True,False,
+wheel-0-16-5-3,True,effect,True,False,
+wheel-0-16-5-3,True,sign,True,False,
+wheel-0-16-5-3,True,large,True,False,
+wheel-0-16-5-3,False,all,True,True,"[11, 13, 14]"
+wheel-0-16-5-3,False,none,True,False,
+wheel-0-16-5-3,False,effect,True,False,
+wheel-0-16-5-3,False,sign,True,False,
+wheel-0-16-5-3,False,large,True,False,
+wheel-0-16-6-3,True,all,True,True,"[11, 13, 14]"
+wheel-0-16-6-3,True,none,True,False,
+wheel-0-16-6-3,True,effect,True,False,
+wheel-0-16-6-3,True,sign,True,False,
+wheel-0-16-6-3,True,large,True,False,
+wheel-0-16-6-3,False,all,True,True,"[11, 13, 14]"
+wheel-0-16-6-3,False,none,True,False,
+wheel-0-16-6-3,False,effect,True,False,
+wheel-0-16-6-3,False,sign,True,False,
+wheel-0-16-6-3,False,large,True,False,
+wheel-1-16-2-1,True,all,False,,
+wheel-1-16-2-1,True,none,False,,
+wheel-1-16-2-1,True,effect,False,,
+wheel-1-16-2-1,True,sign,False,,
+wheel-1-16-2-1,True,large,False,,
+wheel-1-16-2-1,False,all,False,,
+wheel-1-16-2-1,False,none,False,,
+wheel-1-16-2-1,False,effect,False,,
+wheel-1-16-2-1,False,sign,False,,
+wheel-1-16-2-1,False,large,False,,
+wheel-1-16-3-1,True,all,True,True,"[3, 11, 13]"
+wheel-1-16-3-1,True,none,True,False,
+wheel-1-16-3-1,True,effect,False,,
+wheel-1-16-3-1,True,sign,False,,
+wheel-1-16-3-1,True,large,False,,
+wheel-1-16-3-1,False,all,True,True,"[3, 11, 13]"
+wheel-1-16-3-1,False,none,True,False,
+wheel-1-16-3-1,False,effect,False,,
+wheel-1-16-3-1,False,sign,False,,
+wheel-1-16-3-1,False,large,False,,
+wheel-1-16-4-1,True,all,True,True,"[6, 11, 13]"
+wheel-1-16-4-1,True,none,True,False,
+wheel-1-16-4-1,True,effect,True,True,"[4, 7, 11]"
+wheel-1-16-4-1,True,sign,True,True,"[2, 13, 15]"
+wheel-1-16-4-1,True,large,False,,
+wheel-1-16-4-1,False,all,True,True,"[11, 13, 15]"
+wheel-1-16-4-1,False,none,True,False,
+wheel-1-16-4-1,False,effect,True,False,
+wheel-1-16-4-1,False,sign,True,False,
+wheel-1-16-4-1,False,large,False,,
+wheel-1-16-5-1,True,all,True,True,"[11, 12, 13]"
+wheel-1-16-5-1,True,none,True,False,
+wheel-1-16-5-1,True,effect,True,True,"[4, 7, 11]"
+wheel-1-16-5-1,True,sign,True,True,"[2, 13, 15]"
+wheel-1-16-5-1,True,large,True,True,"[6, 12, 15]"
+wheel-1-16-5-1,False,all,True,True,"[11, 13, 15]"
+wheel-1-16-5-1,False,none,True,False,
+wheel-1-16-5-1,False,effect,True,False,
+wheel-1-16-5-1,False,sign,True,False,
+wheel-1-16-5-1,False,large,True,False,
+wheel-1-16-6-1,True,all,True,True,"[11, 12, 13]"
+wheel-1-16-6-1,True,none,True,False,
+wheel-1-16-6-1,True,effect,True,True,"[4, 7, 11]"
+wheel-1-16-6-1,True,sign,True,True,"[2, 13, 15]"
+wheel-1-16-6-1,True,large,True,True,"[6, 12, 15]"
+wheel-1-16-6-1,False,all,True,True,"[11, 13, 15]"
+wheel-1-16-6-1,False,none,True,False,
+wheel-1-16-6-1,False,effect,True,False,
+wheel-1-16-6-1,False,sign,True,False,
+wheel-1-16-6-1,False,large,True,False,
+wheel-1-16-2-3,True,all,False,,
+wheel-1-16-2-3,True,none,False,,
+wheel-1-16-2-3,True,effect,False,,
+wheel-1-16-2-3,True,sign,False,,
+wheel-1-16-2-3,True,large,False,,
+wheel-1-16-2-3,False,all,False,,
+wheel-1-16-2-3,False,none,False,,
+wheel-1-16-2-3,False,effect,False,,
+wheel-1-16-2-3,False,sign,False,,
+wheel-1-16-2-3,False,large,False,,
+wheel-1-16-3-3,True,all,True,False,
+wheel-1-16-3-3,True,none,True,False,
+wheel-1-16-3-3,True,effect,False,,
+wheel-1-16-3-3,True,sign,False,,
+wheel-1-16-3-3,True,large,False,,
+wheel-1-16-3-3,False,all,True,False,
+wheel-1-16-3-3,False,none,True,False,
+wheel-1-16-3-3,False,effect,False,,
+wheel-1-16-3-3,False,sign,False,,
+wheel-1-16-3-3,False,large,False,,
+wheel-1-16-4-3,True,all,True,True,"[6, 11, 13]"
+wheel-1-16-4-3,True,none,True,False,
+wheel-1-16-4-3,True,effect,False,,
+wheel-1-16-4-3,True,sign,True,False,
+wheel-1-16-4-3,True,large,False,,
+wheel-1-16-4-3,False,all,True,True,"[6, 11, 13]"
+wheel-1-16-4-3,False,none,True,False,
+wheel-1-16-4-3,False,effect,False,,
+wheel-1-16-4-3,False,sign,True,False,
+wheel-1-16-4-3,False,large,False,,
+wheel-1-16-5-3,True,all,True,True,"[6, 11, 13]"
+wheel-1-16-5-3,True,none,True,False,
+wheel-1-16-5-3,True,effect,False,,
+wheel-1-16-5-3,True,sign,True,False,
+wheel-1-16-5-3,True,large,True,False,
+wheel-1-16-5-3,False,all,True,True,"[6, 11, 13]"
+wheel-1-16-5-3,False,none,True,False,
+wheel-1-16-5-3,False,effect,False,,
+wheel-1-16-5-3,False,sign,True,False,
+wheel-1-16-5-3,False,large,True,False,
+wheel-1-16-6-3,True,all,True,True,"[6, 11, 13]"
+wheel-1-16-6-3,True,none,True,False,
+wheel-1-16-6-3,True,effect,False,,
+wheel-1-16-6-3,True,sign,True,False,
+wheel-1-16-6-3,True,large,True,False,
+wheel-1-16-6-3,False,all,True,True,"[6, 11, 13]"
+wheel-1-16-6-3,False,none,True,False,
+wheel-1-16-6-3,False,effect,False,,
+wheel-1-16-6-3,False,sign,True,False,
+wheel-1-16-6-3,False,large,True,False,
+wheel-2-16-2-1,True,all,False,,
+wheel-2-16-2-1,True,none,False,,
+wheel-2-16-2-1,True,effect,False,,
+wheel-2-16-2-1,True,sign,False,,
+wheel-2-16-2-1,True,large,False,,
+wheel-2-16-2-1,False,all,False,,
+wheel-2-16-2-1,False,none,False,,
+wheel-2-16-2-1,False,effect,False,,
+wheel-2-16-2-1,False,sign,False,,
+wheel-2-16-2-1,False,large,False,,
+wheel-2-16-3-1,True,all,True,True,"[1, 4, 10, 14]"
+wheel-2-16-3-1,True,none,True,True,"[1, 10, 14]"
+wheel-2-16-3-1,True,effect,False,,
+wheel-2-16-3-1,True,sign,False,,
+wheel-2-16-3-1,True,large,False,,
+wheel-2-16-3-1,False,all,True,True,"[5, 14, 15]"
+wheel-2-16-3-1,False,none,True,False,
+wheel-2-16-3-1,False,effect,False,,
+wheel-2-16-3-1,False,sign,False,,
+wheel-2-16-3-1,False,large,False,,
+wheel-2-16-4-1,True,all,True,True,"[4, 9, 15]"
+wheel-2-16-4-1,True,none,True,True,"[1, 10, 14]"
+wheel-2-16-4-1,True,effect,True,True,"[1, 2, 14]"
+wheel-2-16-4-1,True,sign,True,True,"[1, 10, 14]"
+wheel-2-16-4-1,True,large,False,,
+wheel-2-16-4-1,False,all,True,True,"[4, 8, 15]"
+wheel-2-16-4-1,False,none,True,False,
+wheel-2-16-4-1,False,effect,True,False,
+wheel-2-16-4-1,False,sign,True,False,
+wheel-2-16-4-1,False,large,False,,
+wheel-2-16-5-1,True,all,True,True,"[4, 9, 15]"
+wheel-2-16-5-1,True,none,True,True,"[1, 10, 14]"
+wheel-2-16-5-1,True,effect,True,True,"[1, 2, 14]"
+wheel-2-16-5-1,True,sign,True,True,"[1, 10, 14]"
+wheel-2-16-5-1,True,large,False,,
+wheel-2-16-5-1,False,all,True,True,"[4, 8, 15]"
+wheel-2-16-5-1,False,none,True,False,
+wheel-2-16-5-1,False,effect,True,False,
+wheel-2-16-5-1,False,sign,True,False,
+wheel-2-16-5-1,False,large,False,,
+wheel-2-16-6-1,True,all,True,True,"[4, 9, 15]"
+wheel-2-16-6-1,True,none,True,True,"[1, 10, 14]"
+wheel-2-16-6-1,True,effect,True,True,"[1, 2, 14]"
+wheel-2-16-6-1,True,sign,True,True,"[1, 10, 14]"
+wheel-2-16-6-1,True,large,False,,
+wheel-2-16-6-1,False,all,True,True,"[4, 8, 15]"
+wheel-2-16-6-1,False,none,True,False,
+wheel-2-16-6-1,False,effect,True,False,
+wheel-2-16-6-1,False,sign,True,False,
+wheel-2-16-6-1,False,large,False,,
+wheel-2-16-2-3,True,all,False,,
+wheel-2-16-2-3,True,none,False,,
+wheel-2-16-2-3,True,effect,False,,
+wheel-2-16-2-3,True,sign,False,,
+wheel-2-16-2-3,True,large,False,,
+wheel-2-16-2-3,False,all,False,,
+wheel-2-16-2-3,False,none,False,,
+wheel-2-16-2-3,False,effect,False,,
+wheel-2-16-2-3,False,sign,False,,
+wheel-2-16-2-3,False,large,False,,
+wheel-2-16-3-3,True,all,True,True,"[1, 10, 14]"
+wheel-2-16-3-3,True,none,True,True,"[1, 10, 14]"
+wheel-2-16-3-3,True,effect,False,,
+wheel-2-16-3-3,True,sign,False,,
+wheel-2-16-3-3,True,large,False,,
+wheel-2-16-3-3,False,all,True,True,"[12, 13, 14]"
+wheel-2-16-3-3,False,none,True,False,
+wheel-2-16-3-3,False,effect,False,,
+wheel-2-16-3-3,False,sign,False,,
+wheel-2-16-3-3,False,large,False,,
+wheel-2-16-4-3,True,all,True,True,"[4, 9, 15]"
+wheel-2-16-4-3,True,none,True,True,"[1, 10, 14]"
+wheel-2-16-4-3,True,effect,False,,
+wheel-2-16-4-3,True,sign,True,True,"[1, 10, 14]"
+wheel-2-16-4-3,True,large,False,,
+wheel-2-16-4-3,False,all,True,True,"[4, 9, 15]"
+wheel-2-16-4-3,False,none,True,False,
+wheel-2-16-4-3,False,effect,False,,
+wheel-2-16-4-3,False,sign,True,False,
+wheel-2-16-4-3,False,large,False,,
+wheel-2-16-5-3,True,all,True,True,"[4, 9, 15]"
+wheel-2-16-5-3,True,none,True,True,"[1, 10, 14]"
+wheel-2-16-5-3,True,effect,False,,
+wheel-2-16-5-3,True,sign,True,True,"[1, 10, 14]"
+wheel-2-16-5-3,True,large,False,,
+wheel-2-16-5-3,False,all,True,True,"[4, 9, 15]"
+wheel-2-16-5-3,False,none,True,False,
+wheel-2-16-5-3,False,effect,False,,
+wheel-2-16-5-3,False,sign,True,False,
+wheel-2-16-5-3,False,large,False,,
+wheel-2-16-6-3,True,all,True,True,"[4, 9, 15]"
+wheel-2-16-6-3,True,none,True,True,"[1, 10, 14]"
+wheel-2-16-6-3,True,effect,False,,
+wheel-2-16-6-3,True,sign,True,True,"[1, 10, 14]"
+wheel-2-16-6-3,True,large,False,,
+wheel-2-16-6-3,False,all,True,True,"[4, 9, 15]"
+wheel-2-16-6-3,False,none,True,False,
+wheel-2-16-6-3,False,effect,False,,
+wheel-2-16-6-3,False,sign,True,False,
+wheel-2-16-6-3,False,large,False,,
+wheel-3-16-2-1,True,all,False,,
+wheel-3-16-2-1,True,none,False,,
+wheel-3-16-2-1,True,effect,False,,
+wheel-3-16-2-1,True,sign,False,,
+wheel-3-16-2-1,True,large,False,,
+wheel-3-16-2-1,False,all,False,,
+wheel-3-16-2-1,False,none,False,,
+wheel-3-16-2-1,False,effect,False,,
+wheel-3-16-2-1,False,sign,False,,
+wheel-3-16-2-1,False,large,False,,
+wheel-3-16-3-1,True,all,True,True,"[1, 8, 13]"
+wheel-3-16-3-1,True,none,True,False,
+wheel-3-16-3-1,True,effect,False,,
+wheel-3-16-3-1,True,sign,False,,
+wheel-3-16-3-1,True,large,False,,
+wheel-3-16-3-1,False,all,True,True,"[7, 13, 14]"
+wheel-3-16-3-1,False,none,True,False,
+wheel-3-16-3-1,False,effect,False,,
+wheel-3-16-3-1,False,sign,False,,
+wheel-3-16-3-1,False,large,False,,
+wheel-3-16-4-1,True,all,True,True,"[12, 13, 15]"
+wheel-3-16-4-1,True,none,True,False,
+wheel-3-16-4-1,True,effect,True,True,"[0, 3, 13]"
+wheel-3-16-4-1,True,sign,True,False,
+wheel-3-16-4-1,True,large,False,,
+wheel-3-16-4-1,False,all,True,True,"[12, 13, 15]"
+wheel-3-16-4-1,False,none,True,False,
+wheel-3-16-4-1,False,effect,True,False,
+wheel-3-16-4-1,False,sign,True,False,
+wheel-3-16-4-1,False,large,False,,
+wheel-3-16-5-1,True,all,True,True,"[12, 13, 15]"
+wheel-3-16-5-1,True,none,True,False,
+wheel-3-16-5-1,True,effect,True,True,"[0, 3, 13]"
+wheel-3-16-5-1,True,sign,True,False,
+wheel-3-16-5-1,True,large,True,False,
+wheel-3-16-5-1,False,all,True,True,"[12, 13, 15]"
+wheel-3-16-5-1,False,none,True,False,
+wheel-3-16-5-1,False,effect,True,False,
+wheel-3-16-5-1,False,sign,True,False,
+wheel-3-16-5-1,False,large,True,False,
+wheel-3-16-6-1,True,all,True,True,"[12, 13, 15]"
+wheel-3-16-6-1,True,none,True,False,
+wheel-3-16-6-1,True,effect,True,True,"[0, 3, 13]"
+wheel-3-16-6-1,True,sign,True,False,
+wheel-3-16-6-1,True,large,True,False,
+wheel-3-16-6-1,False,all,True,True,"[12, 13, 15]"
+wheel-3-16-6-1,False,none,True,False,
+wheel-3-16-6-1,False,effect,True,False,
+wheel-3-16-6-1,False,sign,True,False,
+wheel-3-16-6-1,False,large,True,False,
+wheel-3-16-2-3,True,all,False,,
+wheel-3-16-2-3,True,none,False,,
+wheel-3-16-2-3,True,effect,False,,
+wheel-3-16-2-3,True,sign,False,,
+wheel-3-16-2-3,True,large,False,,
+wheel-3-16-2-3,False,all,False,,
+wheel-3-16-2-3,False,none,False,,
+wheel-3-16-2-3,False,effect,False,,
+wheel-3-16-2-3,False,sign,False,,
+wheel-3-16-2-3,False,large,False,,
+wheel-3-16-3-3,True,all,True,True,"[1, 3, 8]"
+wheel-3-16-3-3,True,none,True,False,
+wheel-3-16-3-3,True,effect,False,,
+wheel-3-16-3-3,True,sign,False,,
+wheel-3-16-3-3,True,large,False,,
+wheel-3-16-3-3,False,all,True,True,"[1, 8, 13]"
+wheel-3-16-3-3,False,none,True,False,
+wheel-3-16-3-3,False,effect,False,,
+wheel-3-16-3-3,False,sign,False,,
+wheel-3-16-3-3,False,large,False,,
+wheel-3-16-4-3,True,all,True,True,"[3, 12, 15]"
+wheel-3-16-4-3,True,none,True,False,
+wheel-3-16-4-3,True,effect,False,,
+wheel-3-16-4-3,True,sign,True,False,
+wheel-3-16-4-3,True,large,False,,
+wheel-3-16-4-3,False,all,True,True,"[12, 13, 15]"
+wheel-3-16-4-3,False,none,True,False,
+wheel-3-16-4-3,False,effect,False,,
+wheel-3-16-4-3,False,sign,True,False,
+wheel-3-16-4-3,False,large,False,,
+wheel-3-16-5-3,True,all,True,True,"[12, 13, 15]"
+wheel-3-16-5-3,True,none,True,False,
+wheel-3-16-5-3,True,effect,False,,
+wheel-3-16-5-3,True,sign,True,False,
+wheel-3-16-5-3,True,large,True,False,
+wheel-3-16-5-3,False,all,True,True,"[12, 13, 15]"
+wheel-3-16-5-3,False,none,True,False,
+wheel-3-16-5-3,False,effect,False,,
+wheel-3-16-5-3,False,sign,True,False,
+wheel-3-16-5-3,False,large,True,False,
+wheel-3-16-6-3,True,all,True,True,"[12, 13, 15]"
+wheel-3-16-6-3,True,none,True,False,
+wheel-3-16-6-3,True,effect,True,True,"[0, 3, 13]"
+wheel-3-16-6-3,True,sign,True,False,
+wheel-3-16-6-3,True,large,True,False,
+wheel-3-16-6-3,False,all,True,True,"[12, 13, 15]"
+wheel-3-16-6-3,False,none,True,False,
+wheel-3-16-6-3,False,effect,True,False,
+wheel-3-16-6-3,False,sign,True,False,
+wheel-3-16-6-3,False,large,True,False,
+wheel-4-16-2-1,True,all,True,True,"[1, 3, 12]"
+wheel-4-16-2-1,True,none,True,False,
+wheel-4-16-2-1,True,effect,False,,
+wheel-4-16-2-1,True,sign,False,,
+wheel-4-16-2-1,True,large,False,,
+wheel-4-16-2-1,False,all,True,True,"[1, 3, 12]"
+wheel-4-16-2-1,False,none,True,False,
+wheel-4-16-2-1,False,effect,False,,
+wheel-4-16-2-1,False,sign,False,,
+wheel-4-16-2-1,False,large,False,,
+wheel-4-16-3-1,True,all,True,True,"[1, 3, 12]"
+wheel-4-16-3-1,True,none,True,False,
+wheel-4-16-3-1,True,effect,True,True,"[8, 9, 11]"
+wheel-4-16-3-1,True,sign,True,False,
+wheel-4-16-3-1,True,large,False,,
+wheel-4-16-3-1,False,all,True,True,"[1, 7, 12]"
+wheel-4-16-3-1,False,none,True,False,
+wheel-4-16-3-1,False,effect,True,False,
+wheel-4-16-3-1,False,sign,True,False,
+wheel-4-16-3-1,False,large,False,,
+wheel-4-16-4-1,True,all,True,True,"[6, 14, 15]"
+wheel-4-16-4-1,True,none,True,False,
+wheel-4-16-4-1,True,effect,True,True,"[8, 9, 11]"
+wheel-4-16-4-1,True,sign,True,False,
+wheel-4-16-4-1,True,large,True,False,
+wheel-4-16-4-1,False,all,True,True,"[6, 14, 15]"
+wheel-4-16-4-1,False,none,True,False,
+wheel-4-16-4-1,False,effect,True,False,
+wheel-4-16-4-1,False,sign,True,False,
+wheel-4-16-4-1,False,large,True,False,
+wheel-4-16-5-1,True,all,True,True,"[6, 14, 15]"
+wheel-4-16-5-1,True,none,True,False,
+wheel-4-16-5-1,True,effect,True,True,"[8, 9, 11]"
+wheel-4-16-5-1,True,sign,True,False,
+wheel-4-16-5-1,True,large,True,False,
+wheel-4-16-5-1,False,all,True,True,"[6, 14, 15]"
+wheel-4-16-5-1,False,none,True,False,
+wheel-4-16-5-1,False,effect,True,False,
+wheel-4-16-5-1,False,sign,True,False,
+wheel-4-16-5-1,False,large,True,False,
+wheel-4-16-6-1,True,all,True,True,"[6, 14, 15]"
+wheel-4-16-6-1,True,none,True,False,
+wheel-4-16-6-1,True,effect,True,True,"[8, 9, 11]"
+wheel-4-16-6-1,True,sign,True,False,
+wheel-4-16-6-1,True,large,True,False,
+wheel-4-16-6-1,False,all,True,True,"[6, 14, 15]"
+wheel-4-16-6-1,False,none,True,False,
+wheel-4-16-6-1,False,effect,True,False,
+wheel-4-16-6-1,False,sign,True,False,
+wheel-4-16-6-1,False,large,True,False,
+wheel-4-16-2-3,True,all,True,False,
+wheel-4-16-2-3,True,none,True,False,
+wheel-4-16-2-3,True,effect,False,,
+wheel-4-16-2-3,True,sign,False,,
+wheel-4-16-2-3,True,large,False,,
+wheel-4-16-2-3,False,all,True,False,
+wheel-4-16-2-3,False,none,True,False,
+wheel-4-16-2-3,False,effect,False,,
+wheel-4-16-2-3,False,sign,False,,
+wheel-4-16-2-3,False,large,False,,
+wheel-4-16-3-3,True,all,True,False,
+wheel-4-16-3-3,True,none,True,False,
+wheel-4-16-3-3,True,effect,False,,
+wheel-4-16-3-3,True,sign,True,False,
+wheel-4-16-3-3,True,large,False,,
+wheel-4-16-3-3,False,all,True,False,
+wheel-4-16-3-3,False,none,True,False,
+wheel-4-16-3-3,False,effect,False,,
+wheel-4-16-3-3,False,sign,True,False,
+wheel-4-16-3-3,False,large,False,,
+wheel-4-16-4-3,True,all,True,True,"[3, 14, 15]"
+wheel-4-16-4-3,True,none,True,False,
+wheel-4-16-4-3,True,effect,False,,
+wheel-4-16-4-3,True,sign,True,False,
+wheel-4-16-4-3,True,large,True,False,
+wheel-4-16-4-3,False,all,True,True,"[6, 14, 15]"
+wheel-4-16-4-3,False,none,True,False,
+wheel-4-16-4-3,False,effect,False,,
+wheel-4-16-4-3,False,sign,True,False,
+wheel-4-16-4-3,False,large,True,False,
+wheel-4-16-5-3,True,all,True,True,"[6, 14, 15]"
+wheel-4-16-5-3,True,none,True,False,
+wheel-4-16-5-3,True,effect,True,True,"[8, 9, 11]"
+wheel-4-16-5-3,True,sign,True,False,
+wheel-4-16-5-3,True,large,True,False,
+wheel-4-16-5-3,False,all,True,True,"[6, 14, 15]"
+wheel-4-16-5-3,False,none,True,False,
+wheel-4-16-5-3,False,effect,True,False,
+wheel-4-16-5-3,False,sign,True,False,
+wheel-4-16-5-3,False,large,True,False,
+wheel-4-16-6-3,True,all,True,True,"[6, 14, 15]"
+wheel-4-16-6-3,True,none,True,False,
+wheel-4-16-6-3,True,effect,True,True,"[8, 9, 11]"
+wheel-4-16-6-3,True,sign,True,False,
+wheel-4-16-6-3,True,large,True,False,
+wheel-4-16-6-3,False,all,True,True,"[6, 14, 15]"
+wheel-4-16-6-3,False,none,True,False,
+wheel-4-16-6-3,False,effect,True,False,
+wheel-4-16-6-3,False,sign,True,False,
+wheel-4-16-6-3,False,large,True,False,
+wheel-5-16-2-1,True,all,False,,
+wheel-5-16-2-1,True,none,False,,
+wheel-5-16-2-1,True,effect,False,,
+wheel-5-16-2-1,True,sign,False,,
+wheel-5-16-2-1,True,large,False,,
+wheel-5-16-2-1,False,all,False,,
+wheel-5-16-2-1,False,none,False,,
+wheel-5-16-2-1,False,effect,False,,
+wheel-5-16-2-1,False,sign,False,,
+wheel-5-16-2-1,False,large,False,,
+wheel-5-16-3-1,True,all,True,True,"[2, 3, 15]"
+wheel-5-16-3-1,True,none,True,False,
+wheel-5-16-3-1,True,effect,False,,
+wheel-5-16-3-1,True,sign,False,,
+wheel-5-16-3-1,True,large,False,,
+wheel-5-16-3-1,False,all,True,True,"[2, 8, 12]"
+wheel-5-16-3-1,False,none,True,False,
+wheel-5-16-3-1,False,effect,False,,
+wheel-5-16-3-1,False,sign,False,,
+wheel-5-16-3-1,False,large,False,,
+wheel-5-16-4-1,True,all,True,True,"[4, 12, 14]"
+wheel-5-16-4-1,True,none,True,False,
+wheel-5-16-4-1,True,effect,True,True,"[0, 1, 5]"
+wheel-5-16-4-1,True,sign,True,False,
+wheel-5-16-4-1,True,large,False,,
+wheel-5-16-4-1,False,all,True,True,"[12, 14, 15]"
+wheel-5-16-4-1,False,none,True,False,
+wheel-5-16-4-1,False,effect,True,False,
+wheel-5-16-4-1,False,sign,True,False,
+wheel-5-16-4-1,False,large,False,,
+wheel-5-16-5-1,True,all,True,True,"[4, 12, 14]"
+wheel-5-16-5-1,True,none,True,False,
+wheel-5-16-5-1,True,effect,True,True,"[0, 1, 5]"
+wheel-5-16-5-1,True,sign,True,False,
+wheel-5-16-5-1,True,large,False,,
+wheel-5-16-5-1,False,all,True,True,"[12, 14, 15]"
+wheel-5-16-5-1,False,none,True,False,
+wheel-5-16-5-1,False,effect,True,False,
+wheel-5-16-5-1,False,sign,True,False,
+wheel-5-16-5-1,False,large,False,,
+wheel-5-16-6-1,True,all,True,True,"[4, 12, 14]"
+wheel-5-16-6-1,True,none,True,False,
+wheel-5-16-6-1,True,effect,True,True,"[0, 1, 5]"
+wheel-5-16-6-1,True,sign,True,False,
+wheel-5-16-6-1,True,large,False,,
+wheel-5-16-6-1,False,all,True,True,"[12, 14, 15]"
+wheel-5-16-6-1,False,none,True,False,
+wheel-5-16-6-1,False,effect,True,False,
+wheel-5-16-6-1,False,sign,True,False,
+wheel-5-16-6-1,False,large,False,,
+wheel-5-16-2-3,True,all,False,,
+wheel-5-16-2-3,True,none,False,,
+wheel-5-16-2-3,True,effect,False,,
+wheel-5-16-2-3,True,sign,False,,
+wheel-5-16-2-3,True,large,False,,
+wheel-5-16-2-3,False,all,False,,
+wheel-5-16-2-3,False,none,False,,
+wheel-5-16-2-3,False,effect,False,,
+wheel-5-16-2-3,False,sign,False,,
+wheel-5-16-2-3,False,large,False,,
+wheel-5-16-3-3,True,all,True,True,"[5, 9, 11]"
+wheel-5-16-3-3,True,none,True,False,
+wheel-5-16-3-3,True,effect,False,,
+wheel-5-16-3-3,True,sign,False,,
+wheel-5-16-3-3,True,large,False,,
+wheel-5-16-3-3,False,all,True,True,"[5, 9, 11]"
+wheel-5-16-3-3,False,none,True,False,
+wheel-5-16-3-3,False,effect,False,,
+wheel-5-16-3-3,False,sign,False,,
+wheel-5-16-3-3,False,large,False,,
+wheel-5-16-4-3,True,all,True,True,"[4, 11, 14]"
+wheel-5-16-4-3,True,none,True,False,
+wheel-5-16-4-3,True,effect,False,,
+wheel-5-16-4-3,True,sign,True,False,
+wheel-5-16-4-3,True,large,False,,
+wheel-5-16-4-3,False,all,True,True,"[4, 11, 14]"
+wheel-5-16-4-3,False,none,True,False,
+wheel-5-16-4-3,False,effect,False,,
+wheel-5-16-4-3,False,sign,True,False,
+wheel-5-16-4-3,False,large,False,,
+wheel-5-16-5-3,True,all,True,True,"[4, 11, 14]"
+wheel-5-16-5-3,True,none,True,False,
+wheel-5-16-5-3,True,effect,False,,
+wheel-5-16-5-3,True,sign,True,False,
+wheel-5-16-5-3,True,large,False,,
+wheel-5-16-5-3,False,all,True,True,"[4, 12, 14]"
+wheel-5-16-5-3,False,none,True,False,
+wheel-5-16-5-3,False,effect,False,,
+wheel-5-16-5-3,False,sign,True,False,
+wheel-5-16-5-3,False,large,False,,
+wheel-5-16-6-3,True,all,True,True,"[4, 11, 14]"
+wheel-5-16-6-3,True,none,True,False,
+wheel-5-16-6-3,True,effect,False,,
+wheel-5-16-6-3,True,sign,True,False,
+wheel-5-16-6-3,True,large,False,,
+wheel-5-16-6-3,False,all,True,True,"[4, 12, 14]"
+wheel-5-16-6-3,False,none,True,False,
+wheel-5-16-6-3,False,effect,False,,
+wheel-5-16-6-3,False,sign,True,False,
+wheel-5-16-6-3,False,large,False,,

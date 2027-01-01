@@ -1,0 +1,24 @@
+{
+  "total": 240,
+  "optimal": 196,
+  "infeasible": 44,
+  "exact_pair_cohort": 52,
+  "exact_pair_undercount": 30,
+  "pair_unsafe_orders": 5809,
+  "greedy_worse_bits": 1148,
+  "greedy_worse_K": 3712,
+  "orders": 6272,
+  "order_sensitive": 193,
+  "conflicts": {
+    "3": 5736,
+    "1": 210,
+    "4": 73
+  },
+  "matched_3_6": 48,
+  "bits_improved_3_6": 15,
+  "lag_changes": 7,
+  "matched_lag": 98,
+  "z3": "4.13.4",
+  "python": "3.13.18",
+  "native_cfs": "passed"
+}

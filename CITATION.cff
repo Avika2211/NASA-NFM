@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite MNEMOSYNE if you use this software or its experimental data."
+title: MNEMOSYNE
+type: software
+authors:
+  - family-names: Joshi
+    given-names: Avika
+    affiliation: "Delhi Technological University, Delhi, India"
+    email: "avikajoshi_it24a08_037@dtu.ac.in"
+abstract: "Compute minimum checkpoint width for a finite recovery policy library and audit the pairwise compatibility relaxation."
+keywords:
+  - formal methods
+  - recovery
+  - checkpointing
+  - set cover

@@ -1,0 +1,42 @@
+{
+  ".": [
+    "cFS",
+    "6df747f70a45e3a78b69e052bbebe729a91d96b7",
+    "f5ba9ff13b17360d9ea58846147ffa6349d4e4d7a349d6c2d50945bc9eb891ee"
+  ],
+  "apps/sample_app": [
+    "sample_app",
+    "e8a33c91dd804a869f8ee2d7a50bb99d80f04f1c",
+    "a458c326904084440790ce20740aeeaeb4ccaf2641a8d95001d12b09100be511"
+  ],
+  "cfe": [
+    "cFE",
+    "7a319cd2e18cf77dc6d854962935b2b0d2cc654a",
+    "4371231cad7c41c83cee9006ac0d5309f8c9e7ade61910a915d0677a78480abb"
+  ],
+  "libs/sample_lib": [
+    "sample_lib",
+    "82037a4139b82bf5e81a241454eeac0b3a1581f3",
+    "4f3b165d9af01c9d2e05a93574738f66dbbf1971f6631626bd615bd541f88657"
+  ],
+  "osal": [
+    "osal",
+    "345de3cafb5423224e680bbc5e15cd21ee0662ab",
+    "444d49dffebdacb5dff5611a1835b04e11bd886760782f4ab660dea8a9b08794"
+  ],
+  "psp": [
+    "PSP",
+    "fa3cefd38c0f59e31e5fab3b21e267f47f0015f1",
+    "e4936824305e019d193024d029dfc7e13de4e748edb12b2622cb061aad989cd3"
+  ],
+  "tools/elf2cfetbl": [
+    "elf2cfetbl",
+    "797612c4b11317c839e42a6af913c6a5e0a01f1c",
+    "915b5076a837c01fe8cf3d200b49fd94c6677f1be0d620956e08e90cc1d5109c"
+  ],
+  "tools/tblCRCTool": [
+    "tblCRCTool",
+    "76c626f5757e7e7092d3db1e479e492ed9110245",
+    "2d132cb6ac3036df02de0e8607b0dfc02f87adebe8036e5abd369435a69c9de6"
+  ]
+}

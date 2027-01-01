@@ -1,0 +1,75 @@
+Full grid 196 128 81
+Unique mask vectors 172 106 65
+       K                pair      bits   c   b
+    size      mean      mean      mean sum sum
+n                                             
+16    52  3.673077  3.000000  2.076923  30  16
+32    48  4.083333  3.333333  2.229167  30  11
+64    48  5.229167  4.395833  2.875000  33  29
+128   48  6.229167  5.125000  3.041667  35  25
+     K                pair      bits   c   b
+  size      mean      mean      mean sum sum
+D                                           
+2    4  4.000000  4.000000  2.000000   0   0
+3   48  5.791667  5.625000  2.791667   8   2
+4   48  4.479167  3.687500  2.479167  34  19
+5   48  4.458333  3.229167  2.479167  43  30
+6   48  4.458333  3.229167  2.479167  43  30
+                 feasible failure
+disabled probe                   
+False    all           52      48
+         effect        25       0
+         large         20       0
+         none          52       0
+         sign          40       0
+True     all           52      47
+         effect        25      19
+         large         20       2
+         none          52       8
+         sign          40      13
+     n  total  feasible  median_ms   p95_ms  max_states  verify_ms
+0   16     60        52      2.363    4.356          47      6.633
+1   32     60        48      5.187    8.149         326     15.620
+2   64     60        48     15.630   38.576        2033     46.925
+3  128     60        48     62.297  353.347       42611    134.251
+order
+1     44
+3    191
+4     52
+Name: id, dtype: int64
+{
+  "total": 240,
+  "optimal": 196,
+  "infeasible": 44,
+  "exact_pair_cohort": 52,
+  "exact_pair_undercount": 30,
+  "pair_unsafe_orders": 5809,
+  "greedy_worse_bits": 1148,
+  "greedy_worse_K": 3712,
+  "orders": 6272,
+  "order_sensitive": 193,
+  "conflicts": {
+    "3": 5736,
+    "1": 210,
+    "4": 73
+  },
+  "matched_3_6": 48,
+  "bits_improved_3_6": 15,
+  "lag_changes": 7,
+  "matched_lag": 98,
+  "z3": "4.13.4",
+  "python": "3.12.16",
+  "native_cfs": "passed"
+}
+0 1 ['effect']
+0 15 ['sign']
+1 15 ['sign']
+Table 1 verified
+Disabled 0 group totals [77737, 525325, 0] code/bit gaps by test [27, 23, 0, 0]
+Disabled 1 group totals [56697, 418616, 1770] code/bit gaps by test [30, 16, 13, 1]
+DP 0 extra widths {'prepare_ms': 8.518, 'solve_ms': 2.381, 'wall_ms': 68.099, 'peak_MiB': 7.939}
+FF 43 extra widths {'prepare_ms': 7.578, 'solve_ms': 0.909, 'wall_ms': 55.363, 'peak_MiB': 7.91}
+GC 30 extra widths {'prepare_ms': 7.536, 'solve_ms': 0.117, 'wall_ms': 57.72, 'peak_MiB': 7.908}
+PB 0 extra widths {'prepare_ms': 7.549, 'solve_ms': 52.921, 'wall_ms': 232.678, 'peak_MiB': 41.035}
+Verification {'check_ms': 40.648, 'peak_MiB': 42.646, 'wall_ms': 209.885}
+Map counts Counter({2: 24, 3: 4, 1: 2}) invalid tied assignments (solver dependent) 2

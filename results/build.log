@@ -1,0 +1,827 @@
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- OMIT_DEPRECATED=false: Deprecated elements included in build
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Search path for modules: apps;libs;psp/fsw/modules;cfe/modules
+-- Module 'core_api' found at /content/mn2_qmwkbt46/cfs/cfe/modules/core_api
+-- Module 'core_private' found at /content/mn2_qmwkbt46/cfs/cfe/modules/core_private
+-- Module 'cfe_assert' found at /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_assert
+-- Module 'cfe_testcase' found at /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase
+-- Module 'sample_app' found at /content/mn2_qmwkbt46/cfs/apps/sample_app
+-- Module 'sample_lib' found at /content/mn2_qmwkbt46/cfs/libs/sample_lib
+-- Module 'config' found at /content/mn2_qmwkbt46/cfs/cfe/modules/config
+-- Module 'es' found at /content/mn2_qmwkbt46/cfs/cfe/modules/es
+-- Module 'evs' found at /content/mn2_qmwkbt46/cfs/cfe/modules/evs
+-- Module 'fs' found at /content/mn2_qmwkbt46/cfs/cfe/modules/fs
+-- Module 'sb' found at /content/mn2_qmwkbt46/cfs/cfe/modules/sb
+-- Module 'tbl' found at /content/mn2_qmwkbt46/cfs/cfe/modules/tbl
+-- Module 'time' found at /content/mn2_qmwkbt46/cfs/cfe/modules/time
+-- Module 'osal' found at /content/mn2_qmwkbt46/cfs/osal
+-- Module 'psp' found at /content/mn2_qmwkbt46/cfs/psp
+-- Module 'msg' found at /content/mn2_qmwkbt46/cfs/cfe/modules/msg
+-- Module 'sbr' found at /content/mn2_qmwkbt46/cfs/cfe/modules/sbr
+-- Module 'resourceid' found at /content/mn2_qmwkbt46/cfs/cfe/modules/resourceid
+-- OSAL_SYSTEM_BSPTYPE not defined, no OSAL implementation will be compiled
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/core_api/config/default_cfe_core_api_interface_cfg_values.h for core_api_interface_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/core_api/config/default_cfe_core_api_msgid_mapping.h for core_api_msgid_mapping.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/core_api/config/default_cfe_mission_cfg.h for mission_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/sample_defs/cfe_perfids.h for perfids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_msg.h for test_msg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_msgdefs.h for test_msgdefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_msgstruct.h for test_msgstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_msgids.h for test_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_msgid_values.h for test_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_tbl.h for test_tbl.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_tblstruct.h for test_tblstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_topicid_values.h for test_topicid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_fcncode_values.h for sample_app_fcncode_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_interface_cfg_values.h for sample_app_interface_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_mission_cfg.h for sample_app_mission_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_perfids.h for sample_app_perfids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_msg.h for sample_app_msg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_msgdefs.h for sample_app_msgdefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_msgstruct.h for sample_app_msgstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_tbl.h for sample_app_tbl.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_tbldefs.h for sample_app_tbldefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_tblstruct.h for sample_app_tblstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_topicid_values.h for sample_app_topicid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_mission_cfg.h for es_mission_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_interface_cfg_values.h for es_interface_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_memaddress.h for es_memaddress.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_extern_typedefs.h for es_extern_typedefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_fcncode_values.h for es_fcncode_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_msgdefs.h for es_msgdefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_msg.h for es_msg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_msgstruct.h for es_msgstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_topicid_values.h for es_topicid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_mission_cfg.h for evs_mission_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_interface_cfg_values.h for evs_interface_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_extern_typedefs.h for evs_extern_typedefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_fcncode_values.h for evs_fcncode_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_msgdefs.h for evs_msgdefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_msg.h for evs_msg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_msgstruct.h for evs_msgstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_topicid_values.h for evs_topicid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/fs/config/default_cfe_fs_mission_cfg.h for fs_mission_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/fs/config/default_cfe_fs_interface_cfg_values.h for fs_interface_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/fs/config/default_cfe_fs_filedef.h for fs_filedef.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/fs/config/default_cfe_fs_extern_typedefs.h for fs_extern_typedefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_mission_cfg.h for sb_mission_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_interface_cfg_values.h for sb_interface_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_extern_typedefs.h for sb_extern_typedefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_fcncode_values.h for sb_fcncode_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_msgdefs.h for sb_msgdefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_msg.h for sb_msg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_msgstruct.h for sb_msgstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_topicid_values.h for sb_topicid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_mission_cfg.h for tbl_mission_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_interface_cfg_values.h for tbl_interface_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_extern_typedefs.h for tbl_extern_typedefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_fcncode_values.h for tbl_fcncode_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_msgdefs.h for tbl_msgdefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_msg.h for tbl_msg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_msgstruct.h for tbl_msgstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_topicid_values.h for tbl_topicid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_mission_cfg.h for time_mission_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_interface_cfg_values.h for time_interface_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_extern_typedefs.h for time_extern_typedefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_fcncode_values.h for time_fcncode_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_msgdefs.h for time_msgdefs.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_msg.h for time_msg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_msgstruct.h for time_msgstruct.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_topicid_values.h for time_topicid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/msg/option_inc/default_cfe_msg_hdr_pri.h for cfe_msg_hdr.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/msg/option_inc/default_cfe_msg_sechdr.h for cfe_msg_sechdr.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/resourceid/option_inc/cfe_resourceid_simple.h for cfe_resourceid_typedef.h
+-- Configuring for system arch: native/default_cpu1
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- OMIT_DEPRECATED=false: Deprecated elements included in build
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Performing Test IS_OPTION_SUPPORTED
+-- Performing Test IS_OPTION_SUPPORTED - Success
+-- Using file: /content/mn2_qmwkbt46/cfs/sample_defs/cpu1/cfe_core_api_base_msgid_values.h for cfe_core_api_base_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/core_api/config/default_cfe_msgids.h for cfe_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/core_private/config/default_cfe_platform_cfg.h for platform_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/core_private/config/default_cfe_core_private_internal_cfg.h for cfe_core_private_internal_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_msgids.h for cfe_test_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/config/default_cfe_test_msgid_values.h for cfe_test_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_internal_cfg_values.h for sample_app_internal_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_platform_cfg.h for sample_app_platform_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_perfids.h for sample_app_perfids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_msgids.h for sample_app_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/config/default_sample_app_msgid_values.h for sample_app_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_internal_cfg_values.h for cfe_es_internal_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_msgid_values.h for cfe_es_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_msgids.h for cfe_es_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/es/config/default_cfe_es_platform_cfg.h for cfe_es_platform_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_internal_cfg_values.h for cfe_evs_internal_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_msgid_values.h for cfe_evs_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_msgids.h for cfe_evs_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/evs/config/default_cfe_evs_platform_cfg.h for cfe_evs_platform_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_internal_cfg_values.h for cfe_sb_internal_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_msgid_values.h for cfe_sb_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_msgids.h for cfe_sb_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/sb/config/default_cfe_sb_platform_cfg.h for cfe_sb_platform_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_internal_cfg_values.h for cfe_tbl_internal_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_msgid_values.h for cfe_tbl_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_msgids.h for cfe_tbl_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/tbl/config/default_cfe_tbl_platform_cfg.h for cfe_tbl_platform_cfg.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_internal_cfg_values.h for cfe_time_internal_cfg_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_msgid_values.h for cfe_time_msgid_values.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_msgids.h for cfe_time_msgids.h
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/time/config/default_cfe_time_platform_cfg.h for cfe_time_platform_cfg.h
+-- BSP Selection: generic-linux at /content/mn2_qmwkbt46/cfs/osal/src/bsp/generic-linux
+-- OSAL Selection: posix at /content/mn2_qmwkbt46/cfs/osal/src/os/posix
+-- OSAL Compile Definitions: _XOPEN_SOURCE=600;_POSIX_OS_
+-- PSP Selection: pc-linux
+-- Building Core Module: core_api
+-- Building Core Module: core_private
+-- Building Core Module: config
+-- Building Core Module: es
+-- Building Core Module: evs
+-- Building Core Module: fs
+-- Building Core Module: sb
+-- Building Core Module: tbl
+-- Building Core Module: time
+-- Building Core Module: psp
+-- Building Core Module: msg
+-- CCSDS primary header included in message header (not including CCSDS extended header)
+-- Message Id version 1 in use (MsgId V1)
+-- Building Core Module: sbr
+-- Using hashed map software bus routing implementation
+-- Building Core Module: resourceid
+-- Building Dynamic App: cfe_assert targets=cpu1
+-- Building Dynamic App: cfe_testcase targets=cpu1
+NOTE: "cfeTestAppTable" passed to add_cfe_tables is not a previously-defined application target
+-- Using file: /content/mn2_qmwkbt46/cfs/cfe/modules/cfe_testcase/tables/cfe_test_tbl.c for cfe_test_tbl.c
+-- Building Dynamic App: sample_app targets=cpu1
+-- Using file: /content/mn2_qmwkbt46/cfs/apps/sample_app/fsw/tables/sample_app_tbl.c for sample_app_tbl.c
+-- Building Dynamic App: sample_lib targets=cpu1
+-- Configuring done (2.0s)
+-- Generating done (0.4s)
+-- Build files have been written to: /content/mn2_qmwkbt46/cfs/b/native/default_cpu1
+-- Configuring done (4.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /content/mn2_qmwkbt46/cfs/b
+make: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[1]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[2]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+[ 11%] Building C object tools/elf2cfetbl/CMakeFiles/elf2cfetbl.dir/elf2cfetbl.c.o
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+[ 22%] Building C object cfeconfig_platformdata_tool/CMakeFiles/cfeconfig_platformdata_native_default_cpu1.dir/cfeconfig_platformdata_table.c.o
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[ 22%] Built target cfe-build-env
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[ 22%] Built target cfeconfig_platformdata_native_default_cpu1
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+[ 33%] Building C object cfeconfig_platformdata_tool/CMakeFiles/cfeconfig_platformdata_tool.dir/cfeconfig_platformdata_tool.c.o
+[ 44%] Building C object cfeconfig_platformdata_tool/CMakeFiles/cfeconfig_platformdata_tool.dir/__/src/cfe_configid_nametable.c.o
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[ 44%] Built target cfe-module-version
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[ 44%] Built target mission-version
+[ 55%] Building C object cfeconfig_platformdata_tool/CMakeFiles/cfeconfig_platformdata_tool.dir/__/src/cfe_platform_list.c.o
+[ 66%] Linking C executable cfeconfig_platformdata_tool
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[ 66%] Built target cfeconfig_platformdata_tool
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+[ 77%] Generating ../src/cfeconfig_platformdata_native_default_cpu1.c
+[ 88%] Generating ../src/cfeconfig_platformdata_native_default_cpu1.list
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[ 88%] Built target cfgtool-execute-native_default_cpu1
+[100%] Linking C executable elf2cfetbl
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[100%] Built target elf2cfetbl
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[100%] Built target mission-prebuild
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[4]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[4]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[5]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[5]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[  0%] Generating ../src/cfe_platformcfg_tables.c
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[  0%] Building C object osal/generic-linux_impl/CMakeFiles/osal_generic-linux_impl.dir/src/bsp_start.c.o
+[  0%] Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-binsem.c.o
+[ 50%] Building C object apps/sample_app/CMakeFiles/tblobj_cpu1_sample_app.tbleb3551df8fbff50a8e74d7db0069c16e2585bca2.dir/fsw/tables/sample_app_tbl.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[ 50%] Building C object config/CMakeFiles/config.dir/fsw/src/cfe_config_init.c.o
+[ 50%] Linking C static library libtblobj_cpu1_sample_app.tbleb3551df8fbff50a8e74d7db0069c16e2585bca2.a
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[ 50%] Built target tblobj_cpu1_sample_app.tbleb3551df8fbff50a8e74d7db0069c16e2585bca2
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[ 50%] Building C object apps/cfe_testcase/CMakeFiles/tblobj_cpu1_cfeTestAppTable.tbl14ee9a8f3d45eb89dc991d4398c3324887ed8b2d.dir/tables/cfe_test_tbl.c.o
+[ 50%] Building C object osal/generic-linux_impl/CMakeFiles/osal_generic-linux_impl.dir/src/bsp_console.c.o
+[100%] Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-common.c.o
+[150%] Building C object config/CMakeFiles/config.dir/fsw/src/cfe_config_lookup.c.o
+[150%] Linking C static library libtblobj_cpu1_cfeTestAppTable.tbl14ee9a8f3d45eb89dc991d4398c3324887ed8b2d.a
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[150%] Built target tblobj_cpu1_cfeTestAppTable.tbl14ee9a8f3d45eb89dc991d4398c3324887ed8b2d
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[150%] Generating /content/mn2_qmwkbt46/cfs/b/tables/cpu1_sample_app.tbleb3551df8fbff50a8e74d7db0069c16e2585bca2.sample_app_tbl.d
+[150%] Built target osal_generic-linux_impl
+[150%] Building C object config/CMakeFiles/config.dir/fsw/src/cfe_config_get.c.o
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[150%] Built target generate_table_cpu1_sample_app_sample_app_tbl
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[150%] Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-console.c.o
+[150%] Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_api.c.o
+[200%] Generating /content/mn2_qmwkbt46/cfs/b/tables/cpu1_cfeTestAppTable.tbl14ee9a8f3d45eb89dc991d4398c3324887ed8b2d.cfe_test_tbl.d
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[200%] Built target generate_table_cpu1_cfeTestAppTable_cfe_test_tbl
+make[7]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[7]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+[200%] Built target cfetables
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[5]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[4]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[100%] Built target native_default_cpu1-cfetables
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object evs/CMakeFiles/evs.dir/fsw/src/cfe_evs.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-condvar.c.o
+Building C object config/CMakeFiles/config.dir/fsw/src/cfe_config_set.c.o
+Building C object config/CMakeFiles/config.dir/fsw/src/cfe_config_objtab.c.o
+Building C object config/CMakeFiles/config.dir/fsw/src/cfe_config_eds_disabled.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-countsem.c.o
+Building C object evs/CMakeFiles/evs.dir/fsw/src/cfe_evs_log.c.o
+Building C object config/CMakeFiles/config.dir/content/mn2_qmwkbt46/cfs/b/src/cfe_configid_nametable.c.o
+Building C object config/CMakeFiles/config.dir/__/src/cfe_platformcfg_tables.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_appctrl.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-dirs.c.o
+Building C object evs/CMakeFiles/evs.dir/fsw/src/cfe_evs_task.c.o
+Linking C static library libconfig.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target config
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object fs/CMakeFiles/fs.dir/fsw/src/cfe_fs_api.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-errors.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_apps.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-files.c.o
+Building C object evs/CMakeFiles/evs.dir/fsw/src/cfe_evs_utils.c.o
+Building C object fs/CMakeFiles/fs.dir/fsw/src/cfe_fs_priv.c.o
+Building C object evs/CMakeFiles/evs.dir/fsw/src/cfe_evs_objtab.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-filesys.c.o
+Building C object fs/CMakeFiles/fs.dir/fsw/src/cfe_fs_objtab.c.o
+Building C object evs/CMakeFiles/evs.dir/fsw/src/cfe_evs_dispatch.c.o
+Linking C static library libfs.a
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_backgroundtask.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target fs
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_api.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-heap.c.o
+Linking C static library libevs.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target evs
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_cds.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_api.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-idmap.c.o
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_buf.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-mutex.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_cds_mempool.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_accdesc.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-queues.c.o
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_init.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_crc.c.o
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_priv.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-tasks.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_load.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_erlog.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-timebase.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_loadbuff.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_generic_pool.c.o
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_task.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-gettime.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_registry.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_mempool.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-gettime-monotonic.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-console-bsp.c.o
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_util.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-bsd-select.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_regrec.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_objtab.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_perf.c.o
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_objtab.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-io.c.o
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_dispatch.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_dump.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-files.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_resource.c.o
+Building C object sb/CMakeFiles/sb.dir/fsw/src/cfe_sb_msg_id_util.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_dumpctl.c.o
+Linking C static library libsb.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-file-allocate.c.o
+Built target sb
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-dirs.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_handlelink.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_start.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_startupscript.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_valresult.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-no-shell.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-loader.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-dl-loader.c.o
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[100%] Built target mission-cfetables
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[4]: Entering directory '/content/mn2_qmwkbt46/cfs/b/tables'
+mkdir: created directory 'elf'
+mkdir: created directory 'elf/cpu1/'
+mkdir: created directory 'staging/cpu1'
+mkdir: created directory 'staging/cpu1/cf/'
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-dl-symtab.c.o
+Table build completed
+make[4]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/tables'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[100%] Built target tabletool-execute
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_internal.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object time/CMakeFiles/time.dir/fsw/src/cfe_time_api.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_syslog.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-bsd-sockets.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_task.c.o
+Building C object time/CMakeFiles/time.dir/fsw/src/cfe_time_task.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_transaction.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-network-gethostname.c.o
+Building C object time/CMakeFiles/time.dir/fsw/src/cfe_time_tone.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-posix-network-gethostid.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_task.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-bsd-sockets-dns.c.o
+Building C object time/CMakeFiles/time.dir/fsw/src/cfe_time_utils.c.o
+Building C object es/CMakeFiles/es.dir/fsw/src/cfe_es_dispatch.c.o
+Linking C static library libes.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/src/os-impl-rwlock.c.o
+Built target es
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_task_cmds.c.o
+Building C object time/CMakeFiles/time.dir/fsw/src/cfe_time_objtab.c.o
+Building C object time/CMakeFiles/time.dir/fsw/src/cfe_time_dispatch.c.o
+Building C object osal/posix_impl/CMakeFiles/osal_posix_impl.dir/content/mn2_qmwkbt46/cfs/osal/src/os/portable/os-impl-pthread-affinity-np.c.o
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/ram_notimpl-pc-linux-impl/CMakeFiles/ram_notimpl.dir/cfe_psp_ram_notimpl.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target osal_posix_impl
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_objtab.c.o
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Linking C static library libtime.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/pc-linux-impl/CMakeFiles/psp-pc-linux-impl.dir/src/cfe_psp_exception.c.o
+Linking C static library libram_notimpl.a
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_passthru_codec.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target time
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target ram_notimpl
+Building C object psp/pc-linux-impl/CMakeFiles/psp-pc-linux-impl.dir/src/cfe_psp_memory.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/pc-linux-shared/CMakeFiles/psp-pc-linux-shared.dir/src/cfe_psp_error.c.o
+Building C object psp/pc-linux-shared/CMakeFiles/psp-pc-linux-shared.dir/src/cfe_psp_exceptionstorage.c.o
+Building C object tbl/CMakeFiles/tbl.dir/fsw/src/cfe_tbl_dispatch.c.o
+Building C object psp/pc-linux-shared/CMakeFiles/psp-pc-linux-shared.dir/src/cfe_psp_memrange.c.o
+Building C object psp/pc-linux-impl/CMakeFiles/psp-pc-linux-impl.dir/src/cfe_psp_ssr.c.o
+Building C object psp/pc-linux-impl/CMakeFiles/psp-pc-linux-impl.dir/src/cfe_psp_start.c.o
+Building C object psp/pc-linux-shared/CMakeFiles/psp-pc-linux-shared.dir/src/cfe_psp_memutils.c.o
+Linking C static library libtbl.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target tbl
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/soft_timebase-pc-linux-impl/CMakeFiles/soft_timebase.dir/cfe_psp_soft_timebase.c.o
+Building C object psp/pc-linux-impl/CMakeFiles/psp-pc-linux-impl.dir/src/cfe_psp_support.c.o
+Building C object psp/pc-linux-shared/CMakeFiles/psp-pc-linux-shared.dir/src/cfe_psp_module.c.o
+Linking C static library libsoft_timebase.a
+Building C object psp/pc-linux-impl/CMakeFiles/psp-pc-linux-impl.dir/src/cfe_psp_watchdog.c.o
+Building C object psp/pc-linux-shared/CMakeFiles/psp-pc-linux-shared.dir/src/cfe_psp_version.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target soft_timebase
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/timebase_posix_clock-pc-linux-impl/CMakeFiles/timebase_posix_clock.dir/cfe_psp_timebase_posix_clock.c.o
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target psp-pc-linux-shared
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/eeprom_mmap_file-pc-linux-impl/CMakeFiles/eeprom_mmap_file.dir/cfe_psp_eeprom_mmap_file.c.o
+Building C object psp/port_notimpl-pc-linux-impl/CMakeFiles/port_notimpl.dir/cfe_psp_port_notimpl.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target psp-pc-linux-impl
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/iodriver-pc-linux-impl/CMakeFiles/iodriver.dir/src/iodriver.c.o
+Linking C static library libtimebase_posix_clock.a
+Linking C static library libeeprom_mmap_file.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target timebase_posix_clock
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Linking C static library libport_notimpl.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/linux_sysmon-pc-linux-impl/CMakeFiles/linux_sysmon.dir/linux_sysmon.c.o
+Built target eeprom_mmap_file
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target port_notimpl
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object psp/endian_api-pc-linux-impl/CMakeFiles/endian_api.dir/cfe_psp_endian_common.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_ccsdspri.c.o
+Linking C static library libiodriver.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target iodriver
+Building C object psp/endian_api-pc-linux-impl/CMakeFiles/endian_api.dir/cfe_psp_endian_wrappers.c.o
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Linking C static library liblinux_sysmon.a
+Building C object sbr/CMakeFiles/sbr.dir/fsw/src/cfe_sbr_map_hash.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target linux_sysmon
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Linking C static library libendian_api.a
+Building C object resourceid/CMakeFiles/resourceid.dir/fsw/src/cfe_resourceid_api.c.o
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_init.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target endian_api
+Building C object sbr/CMakeFiles/sbr.dir/fsw/src/cfe_sbr_route_unsorted.c.o
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_integrity.c.o
+Building C object resourceid/CMakeFiles/resourceid.dir/fsw/src/cfe_resourceid_objtab.c.o
+Building C object sbr/CMakeFiles/sbr.dir/fsw/src/cfe_sbr_objtab.c.o
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object osal/ut_assert/CMakeFiles/ut_assert_pic.dir/src/utassert.c.o
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_msgid_shared.c.o
+Linking C static library libresourceid.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Linking C static library libsbr.a
+Built target resourceid
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/cfe_test.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target sbr
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_sechdr_checksum.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object apps/sample_app/CMakeFiles/sample_app.dir/fsw/src/sample_app.c.o
+Building C object osal/ut_assert/CMakeFiles/ut_assert_pic.dir/src/utlist.c.o
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_sechdr_fc.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/cfe_test_table.c.o
+Building C object osal/ut_assert/CMakeFiles/ut_assert_pic.dir/src/utstubs.c.o
+Building C object apps/sample_app/CMakeFiles/sample_app.dir/fsw/src/sample_app_cmds.c.o
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_sechdr_time.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_application_control_test.c.o
+Building C object apps/sample_app/CMakeFiles/sample_app.dir/fsw/src/sample_app_utils.c.o
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_objtab.c.o
+Building C object apps/sample_app/CMakeFiles/sample_app.dir/fsw/src/sample_app_dispatch.c.o
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_initdefaulthdr_pri.c.o
+Building C object osal/ut_assert/CMakeFiles/ut_assert_pic.dir/src/uttest.c.o
+Building C object msg/CMakeFiles/msg.dir/fsw/src/cfe_msg_msgid_v1.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_behavior_test.c.o
+Linking C shared module sample_app.so
+Building C object osal/ut_assert/CMakeFiles/ut_assert_pic.dir/src/uttools.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target sample_app
+Linking C static library libmsg.a
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object apps/sample_lib/CMakeFiles/sample_lib.dir/fsw/src/sample_lib.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target msg
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object osal/CMakeFiles/osal_bsp.dir/src/bsp/shared/src/osapi-bsp.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_error_test.c.o
+Building C object osal/CMakeFiles/osal_bsp.dir/src/bsp/shared/src/bsp_default_app_run.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target ut_assert_pic
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Linking C shared module sample_lib.so
+Building C object psp/CMakeFiles/psp-pc-linux.dir/pc-linux_module_list.c.o
+Building C object osal/CMakeFiles/osal_bsp.dir/src/bsp/shared/src/bsp_default_app_startup.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_info_test.c.o
+Building C object osal/CMakeFiles/osal_bsp.dir/src/bsp/shared/src/bsp_default_symtab.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target sample_lib
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object apps/cfe_assert/CMakeFiles/cfe_assert.dir/src/cfe_assert_io.c.o
+Building C object osal/CMakeFiles/osal_bsp.dir/src/bsp/shared/src/bsp_default_resourcecfg.c.o
+Linking C static library libpsp-pc-linux.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target psp-pc-linux
+Linking C static library libosal_bsp.a
+Building C object apps/cfe_assert/CMakeFiles/cfe_assert.dir/src/cfe_assert_init.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target osal_bsp
+Building C object apps/cfe_assert/CMakeFiles/cfe_assert.dir/src/cfe_assert_runner.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_task_test.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_cds_test.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_counter_test.c.o
+Linking C shared module cfe_assert.so
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target cfe_assert
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_misc_test.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_mempool_test.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_perf_test.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/es_resource_id_test.c.o
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-binsem.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object osal/ut_assert/CMakeFiles/ut_assert.dir/src/utassert.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/evs_filters_test.c.o
+Building C object osal/ut_assert/CMakeFiles/ut_assert.dir/src/utlist.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-clock.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/evs_send_test.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-common.c.o
+Building C object osal/ut_assert/CMakeFiles/ut_assert.dir/src/utstubs.c.o
+Building C object osal/ut_assert/CMakeFiles/ut_assert.dir/src/uttest.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/fs_header_test.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-condvar.c.o
+Building C object osal/ut_assert/CMakeFiles/ut_assert.dir/src/uttools.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/fs_util_test.c.o
+Building C object osal/ut_assert/CMakeFiles/ut_assert.dir/src/utbsp.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-countsem.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/message_id_test.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-dir.c.o
+Linking C static library libut_assert.a
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/msg_api_test.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-errors.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/resource_id_misc_test.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target ut_assert
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/utstub-helpers.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-file.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-binsem-stubs.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/sb_performance_test.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-filesys.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-binsem-handlers.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-heap.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-clock-stubs.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-idmap.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-clock-handlers.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/sb_pipe_mang_test.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/sb_sendrecv_test.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-common-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-common-handlers.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-module.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-condvar-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-countsem-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-countsem-handlers.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/sb_subscription_test.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-mutex.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-dir-stubs.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/tbl_content_access_test.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-dir-handlers.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-network.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-printf.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/tbl_content_mang_test.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-task-affinity.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-error-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-error-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-file-stubs.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-queue.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-file-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-filesys-stubs.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-rwlock.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/tbl_information_test.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-filesys-handlers.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-select.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-shell.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-sockets.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/tbl_registration_test.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/time_arithmetic_test.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-heap-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-heap-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-idmap-stubs.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-task.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-timebase.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-idmap-handlers.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/time_current_test.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-time.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-module-stubs.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-version.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-module-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-mutex-stubs.c.o
+Building C object osal/CMakeFiles/osal.dir/src/os/shared/src/osapi-debug.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/time_conversion_test.c.o
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/time_external_test.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-mutex-handlers.c.o
+Linking C static library libosal.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-network-stubs.c.o
+Built target osal
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object apps/cfe_testcase/CMakeFiles/cfe_testcase.dir/src/time_misc_test.c.o
+Generating cfe_module_version_table.c
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-network-handlers.c.o
+Generating cfe_build_env_table.c
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Building C object cpu1/CMakeFiles/core-cpu1.dir/content/mn2_qmwkbt46/cfs/b/src/cfe_mission_strings.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-printf-stubs.c.o
+Building C object cpu1/CMakeFiles/core-cpu1.dir/cfe_module_version_table.c.o
+Building C object cpu1/CMakeFiles/core-cpu1.dir/cfe_build_env_table.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-printf-handlers.c.o
+Building C object cpu1/CMakeFiles/core-cpu1.dir/cfe_psp_module_list.c.o
+Linking C shared module cfe_testcase.so
+Building C object cpu1/CMakeFiles/core-cpu1.dir/cfe_static_symbol_list.c.o
+Building C object cpu1/CMakeFiles/core-cpu1.dir/cfe_static_module_list.c.o
+Building C object cpu1/CMakeFiles/core-cpu1.dir/src/target_config.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-queue-stubs.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target cfe_testcase
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-queue-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-rwlock-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-rwlock-handlers.c.o
+Linking C executable core-cpu1
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-select-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-shell-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-sockets-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-sockets-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-task-stubs.c.o
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target core-cpu1
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-task-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-task-affinity-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-task-affinity-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-timer-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-timer-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-timebase-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-timebase-handlers.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-version-stubs.c.o
+Building C object osal/ut-stubs/CMakeFiles/ut_osapi_stubs.dir/osapi-version-handlers.c.o
+Linking C static library libut_osapi_stubs.a
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Built target ut_osapi_stubs
+make[5]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+Install the project...
+-- Install configuration: "debug"
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/cpu1/cf/cfe_assert.so
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/cpu1/cf/cfe_testcase.so
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/cpu1/cf/sample_app.so
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/cpu1/cf/sample_lib.so
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/cpu1/core-cpu1
+make[4]: Leaving directory '/content/mn2_qmwkbt46/cfs/b/native/default_cpu1'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[100%] Built target native_default_cpu1-install
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[4]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[5]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[ 11%] Built target cfeconfig_platformdata_native_default_cpu1
+[ 22%] Building C object tools/tblCRCTool/CMakeFiles/cfe_ts_crc.dir/cfe_ts_crc.c.o
+make[6]: Entering directory '/content/mn2_qmwkbt46/cfs/b'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[ 66%] Built target cfeconfig_platformdata_tool
+[ 88%] Built target elf2cfetbl
+[100%] Linking C executable cfe_ts_crc
+make[6]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+[100%] Built target cfe_ts_crc
+make[5]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+Install the project...
+-- Install configuration: "debug"
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/host/cfe_ts_crc
+-- Up-to-date: /content/mn2_qmwkbt46/cfs/b/exe/.
+-- Up-to-date: /content/mn2_qmwkbt46/cfs/b/exe/./cpu1
+-- Up-to-date: /content/mn2_qmwkbt46/cfs/b/exe/./cpu1/cf
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/./cpu1/cf/cfe_test_tbl.tbl
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/./cpu1/cf/sample_app_tbl.tbl
+-- Installing: /content/mn2_qmwkbt46/cfs/b/exe/host/elf2cfetbl
+make[4]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[3]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+Built target mission-install
+make[2]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make[1]: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
+make: Leaving directory '/content/mn2_qmwkbt46/cfs/b'
